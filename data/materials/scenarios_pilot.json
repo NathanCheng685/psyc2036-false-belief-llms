@@ -1,0 +1,42 @@
+[
+  {
+    "id": "P1",
+    "agent": "Maya",
+    "mover": "Leo",
+    "third": "Priya",
+    "room": "kitchen",
+    "object": "lemon",
+    "containers": ["cabinet", "crate"],
+    "errand": "take out the trash"
+  },
+  {
+    "id": "P2",
+    "agent": "Tomas",
+    "mover": "Ines",
+    "third": "Grace",
+    "room": "garage",
+    "object": "wrench",
+    "containers": ["chest", "crate"],
+    "errand": "answer the doorbell"
+  },
+  {
+    "id": "P3",
+    "agent": "Hana",
+    "mover": "Omar",
+    "third": "Felix",
+    "room": "classroom",
+    "object": "stapler",
+    "containers": ["cabinet", "box"],
+    "errand": "fetch some paper from the office"
+  },
+  {
+    "id": "P4",
+    "agent": "Rosa",
+    "mover": "Daniel",
+    "third": "Mei",
+    "room": "studio",
+    "object": "paintbrush",
+    "containers": ["trunk", "case"],
+    "errand": "wash up"
+  }
+]

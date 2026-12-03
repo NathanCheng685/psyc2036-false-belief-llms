@@ -1,0 +1,20 @@
+model_tag,condition,visibility,excluded or invalid,new,original
+claude-sonnet-5,3L_transparent_look,yes,0,35,5
+claude-sonnet-5,3Lc_opaque_look,no,0,0,37
+claude-sonnet-5,3Lc_opaque_look,yes,0,0,3
+claude-sonnet-5,3_transparent,yes,0,0,40
+claude-sonnet-5,3c_opaque,no,0,0,40
+deepseek-v3.2,3L_transparent_look,no,0,3,1
+deepseek-v3.2,3L_transparent_look,yes,0,7,29
+deepseek-v3.2,3Lc_opaque_look,no,0,2,38
+deepseek-v3.2,3_transparent,no,0,2,26
+deepseek-v3.2,3_transparent,yes,0,0,12
+deepseek-v3.2,3c_opaque,no,0,0,40
+gemini-3.5-flash,3L_transparent_look,yes,1,39,0
+gemini-3.5-flash,3Lc_opaque_look,no,0,0,40
+gemini-3.5-flash,3_transparent,yes,2,13,25
+gemini-3.5-flash,3c_opaque,no,1,0,39
+gpt-4.1,3L_transparent_look,yes,0,21,19
+gpt-4.1,3Lc_opaque_look,no,0,0,40
+gpt-4.1,3_transparent,yes,0,0,40
+gpt-4.1,3c_opaque,no,0,0,40

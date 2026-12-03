@@ -1,0 +1,633 @@
+10-28 18:56 4472 trials left, sending up to 672 today
+1120 trials x 4 models, call budget 672
+deepseek-v3.2: 1118 trials to send
+gemini-3.5-flash: 1118 trials to send
+gpt-4.1: 1118 trials to send
+claude-sonnet-5: 1118 trials to send
+gpt-4.1: 12/1118
+deepseek-v3.2: 12/1118
+gemini-3.5-flash: 12/1118
+claude-sonnet-5: 12/1118
+deepseek-v3.2: 24/1118
+gpt-4.1: 24/1118
+gemini-3.5-flash: 24/1118
+claude-sonnet-5: 24/1118
+gpt-4.1: 36/1118
+gemini-3.5-flash: 36/1118
+deepseek-v3.2: 36/1118
+claude-sonnet-5: 36/1118
+gemini-3.5-flash: 48/1118
+deepseek-v3.2: 48/1118
+claude-sonnet-5: 48/1118
+gpt-4.1: 48/1118
+gemini-3.5-flash: 60/1118
+deepseek-v3.2: 60/1118
+claude-sonnet-5: 60/1118
+gpt-4.1: 60/1118
+gpt-4.1: 72/1118
+gemini-3.5-flash: 72/1118
+claude-sonnet-5: 72/1118
+deepseek-v3.2: 72/1118
+deepseek-v3.2: 84/1118
+gemini-3.5-flash: 84/1118
+gpt-4.1: 84/1118
+claude-sonnet-5: 84/1118
+gemini-3.5-flash: 96/1118
+claude-sonnet-5: 96/1118
+gpt-4.1: 96/1118
+deepseek-v3.2: 96/1118
+deepseek-v3.2: 108/1118
+gpt-4.1: 108/1118
+claude-sonnet-5: 108/1118
+gemini-3.5-flash: 108/1118
+gpt-4.1: 120/1118
+gemini-3.5-flash: 120/1118
+deepseek-v3.2: 120/1118
+claude-sonnet-5: 120/1118
+gemini-3.5-flash: 132/1118
+deepseek-v3.2: 132/1118
+claude-sonnet-5: 132/1118
+gpt-4.1: 132/1118
+gemini-3.5-flash: 144/1118
+claude-sonnet-5: 144/1118
+gpt-4.1: 144/1118
+deepseek-v3.2: 144/1118
+gemini-3.5-flash: 156/1118
+gpt-4.1: 156/1118
+deepseek-v3.2: 156/1118
+claude-sonnet-5: 156/1118
+deepseek-v3.2: 168/1118
+deepseek-v3.2: call budget reached, stopping
+gpt-4.1: 168/1118
+gpt-4.1: call budget reached, stopping
+claude-sonnet-5: 168/1118
+claude-sonnet-5: call budget reached, stopping
+gemini-3.5-flash: 168/1118
+gemini-3.5-flash: call budget reached, stopping
+10-28 19:54 waiting until 10-29 00:05
+10-29 00:09 3800 trials left, sending up to 680 today
+1120 trials x 4 models, call budget 680
+claude-sonnet-5: 950 trials to send
+deepseek-v3.2: 950 trials to send
+gpt-4.1: 950 trials to send
+gemini-3.5-flash: 950 trials to send
+claude-sonnet-5: quota exhausted after 6 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:47:53." }); rerun later to resume
+gpt-4.1: quota exhausted after 6 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:47:53." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 6 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:47:53." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 6 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:47:53." }); rerun later to resume
+10-29 00:12 waiting until 10-29 02:12
+10-29 02:12 3776 trials left, sending up to 656 today
+1120 trials x 4 models, call budget 656
+gpt-4.1: 944 trials to send
+gemini-3.5-flash: 944 trials to send
+claude-sonnet-5: 944 trials to send
+deepseek-v3.2: 944 trials to send
+gpt-4.1: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:47:40." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:47:40." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:47:40." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:47:39." }); rerun later to resume
+10-29 02:12 waiting until 10-29 04:12
+10-29 04:12 3776 trials left, sending up to 656 today
+1120 trials x 4 models, call budget 656
+gemini-3.5-flash: 944 trials to send
+gpt-4.1: 944 trials to send
+claude-sonnet-5: 944 trials to send
+deepseek-v3.2: 944 trials to send
+gpt-4.1: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:47:25." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:47:25." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:47:25." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:47:25." }); rerun later to resume
+10-29 04:12 waiting until 10-29 06:12
+10-29 06:12 3776 trials left, sending up to 656 today
+1120 trials x 4 models, call budget 656
+claude-sonnet-5: 944 trials to send
+gpt-4.1: 944 trials to send
+deepseek-v3.2: 944 trials to send
+gemini-3.5-flash: 944 trials to send
+deepseek-v3.2: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:47:12." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:47:12." }); rerun later to resume
+gpt-4.1: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:47:12." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 0 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:47:10." }); rerun later to resume
+10-29 06:12 waiting until 10-29 08:12
+10-29 08:12 3776 trials left, sending up to 656 today
+1120 trials x 4 models, call budget 656
+claude-sonnet-5: 944 trials to send
+deepseek-v3.2: 944 trials to send
+gemini-3.5-flash: 944 trials to send
+gpt-4.1: 944 trials to send
+deepseek-v3.2: 12/944
+gemini-3.5-flash: 12/944
+claude-sonnet-5: 12/944
+gpt-4.1: 12/944
+deepseek-v3.2: 24/944
+gemini-3.5-flash: 24/944
+claude-sonnet-5: 24/944
+gpt-4.1: 24/944
+gemini-3.5-flash: 36/944
+deepseek-v3.2: 36/944
+claude-sonnet-5: 36/944
+gpt-4.1: 36/944
+gemini-3.5-flash: 48/944
+deepseek-v3.2: 48/944
+claude-sonnet-5: 48/944
+gpt-4.1: 48/944
+gemini-3.5-flash: 60/944
+claude-sonnet-5: 60/944
+deepseek-v3.2: 60/944
+gpt-4.1: 60/944
+gemini-3.5-flash: 72/944
+deepseek-v3.2: 72/944
+claude-sonnet-5: 72/944
+gpt-4.1: 72/944
+claude-sonnet-5: 84/944
+deepseek-v3.2: 84/944
+gemini-3.5-flash: 84/944
+gpt-4.1: 84/944
+   HTTP 500, retrying: { "statusCode": 500, "message": "Internal server error", "activityId": "f0711f30-9530-437c-a01f-2c14
+gemini-3.5-flash: 96/944
+deepseek-v3.2: 96/944
+gpt-4.1: 96/944
+claude-sonnet-5: 96/944
+deepseek-v3.2: 108/944
+gemini-3.5-flash: 108/944
+gpt-4.1: 108/944
+claude-sonnet-5: 108/944
+gemini-3.5-flash: 120/944
+deepseek-v3.2: 120/944
+gpt-4.1: 120/944
+claude-sonnet-5: 120/944
+deepseek-v3.2: 132/944
+gemini-3.5-flash: 132/944
+gpt-4.1: 132/944
+claude-sonnet-5: 132/944
+gemini-3.5-flash: 144/944
+deepseek-v3.2: 144/944
+gpt-4.1: 144/944
+claude-sonnet-5: 144/944
+deepseek-v3.2: 156/944
+gemini-3.5-flash: 156/944
+gpt-4.1: 156/944
+claude-sonnet-5: 156/944
+deepseek-v3.2: call budget reached, stopping
+claude-sonnet-5: call budget reached, stopping
+gpt-4.1: call budget reached, stopping
+gemini-3.5-flash: call budget reached, stopping
+10-29 09:10 waiting until 10-30 00:05
+10-30 00:06 3120 trials left, sending up to 680 today
+1120 trials x 4 models, call budget 680
+gpt-4.1: 780 trials to send
+claude-sonnet-5: 781 trials to send
+gemini-3.5-flash: 779 trials to send
+deepseek-v3.2: 780 trials to send
+gemini-3.5-flash: 12/779
+gpt-4.1: 12/780
+deepseek-v3.2: 12/780
+claude-sonnet-5: 12/781
+gemini-3.5-flash: quota exhausted after 13 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:48:41." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 13 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:48:41." }); rerun later to resume
+gpt-4.1: quota exhausted after 13 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:48:41." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 13 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:48:41." }); rerun later to resume
+10-30 00:11 waiting until 10-30 02:11
+10-30 02:11 3068 trials left, sending up to 628 today
+1120 trials x 4 models, call budget 628
+claude-sonnet-5: 768 trials to send
+gpt-4.1: 767 trials to send
+gemini-3.5-flash: 766 trials to send
+deepseek-v3.2: 767 trials to send
+claude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:47:57." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:47:57." }); rerun later to resume
+gpt-4.1: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:47:57." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:47:57." }); rerun later to resume
+10-30 02:12 waiting until 10-30 04:12
+10-30 04:12 3064 trials left, sending up to 624 today
+1120 trials x 4 models, call budget 624
+gpt-4.1: 766 trials to send
+deepseek-v3.2: 766 trials to send
+claude-sonnet-5: 767 trials to send
+gemini-3.5-flash: 765 trials to send
+gpt-4.1: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:47:12." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:47:12." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:47:12." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:47:12." }); rerun later to resume
+10-30 04:12 waiting until 10-30 06:12
+10-30 06:13 3060 trials left, sending up to 620 today
+1120 trials x 4 models, call budget 620
+gpt-4.1: 765 trials to send
+deepseek-v3.2: 765 trials to send
+claude-sonnet-5: 766 trials to send
+gemini-3.5-flash: 764 trials to send
+deepseek-v3.2: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:46:27." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:46:06." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:46:06." }); rerun later to resume
+gpt-4.1: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:46:06." }); rerun later to resume
+10-30 06:14 waiting until 10-30 08:14
+10-30 08:14 3053 trials left, sending up to 613 today
+1120 trials x 4 models, call budget 613
+gemini-3.5-flash: 762 trials to send
+gpt-4.1: 763 trials to send
+deepseek-v3.2: 764 trials to send
+claude-sonnet-5: 764 trials to send
+deepseek-v3.2: 12/764
+gemini-3.5-flash: 12/762
+gpt-4.1: 12/763
+claude-sonnet-5: 12/764
+gemini-3.5-flash: 24/762
+deepseek-v3.2: 24/764
+gpt-4.1: 24/763
+claude-sonnet-5: 24/764
+gpt-4.1: 36/763
+claude-sonnet-5: 36/764
+gemini-3.5-flash: 36/762
+deepseek-v3.2: 36/764
+deepseek-v3.2: 48/764
+gemini-3.5-flash: 48/762
+gpt-4.1: 48/763
+claude-sonnet-5: 48/764
+gemini-3.5-flash: 60/762
+claude-sonnet-5: 60/764
+gpt-4.1: 60/763
+deepseek-v3.2: 60/764
+gpt-4.1: 72/763
+deepseek-v3.2: 72/764
+claude-sonnet-5: 72/764
+gemini-3.5-flash: 72/762
+gemini-3.5-flash: 84/762
+gpt-4.1: 84/763
+claude-sonnet-5: 84/764
+deepseek-v3.2: 84/764
+deepseek-v3.2: 96/764
+gemini-3.5-flash: 96/762
+gpt-4.1: 96/763
+claude-sonnet-5: 96/764
+gemini-3.5-flash: 108/762
+deepseek-v3.2: 108/764
+claude-sonnet-5: 108/764
+gpt-4.1: 108/763
+gpt-4.1: 120/763
+gemini-3.5-flash: 120/762
+claude-sonnet-5: 120/764
+deepseek-v3.2: 120/764
+gemini-3.5-flash: 132/762
+deepseek-v3.2: 132/764
+claude-sonnet-5: 132/764
+gpt-4.1: 132/763
+gemini-3.5-flash: 144/762
+deepseek-v3.2: 144/764
+gpt-4.1: 144/763
+claude-sonnet-5: 144/764
+gemini-3.5-flash: call budget reached, stopping
+gpt-4.1: call budget reached, stopping
+claude-sonnet-5: call budget reached, stopping
+deepseek-v3.2: call budget reached, stopping
+10-30 09:08 waiting until 10-31 00:05
+10-31 00:08 2440 trials left, sending up to 680 today
+1120 trials x 4 models, call budget 680
+gemini-3.5-flash: 609 trials to send
+claude-sonnet-5: 611 trials to send
+deepseek-v3.2: 610 trials to send
+gpt-4.1: 610 trials to send
+gemini-3.5-flash: 12/609
+deepseek-v3.2: 12/610
+gpt-4.1: 12/610
+claude-sonnet-5: 12/611
+gemini-3.5-flash: quota exhausted after 22 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:43:40." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 22 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:43:40." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 22 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:43:40." }); rerun later to resume
+gpt-4.1: quota exhausted after 23 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:43:19." }); rerun later to resume
+10-31 00:16 waiting until 10-31 02:16
+10-31 02:17 2351 trials left, sending up to 591 today
+1120 trials x 4 models, call budget 591
+deepseek-v3.2: 588 trials to send
+claude-sonnet-5: 589 trials to send
+gpt-4.1: 587 trials to send
+gemini-3.5-flash: 587 trials to send
+claude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:42:24." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:42:24." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:42:24." }); rerun later to resume
+gpt-4.1: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:42:24." }); rerun later to resume
+10-31 02:17 waiting until 10-31 04:17
+10-31 04:17 2347 trials left, sending up to 587 today
+1120 trials x 4 models, call budget 587
+gpt-4.1: 586 trials to send
+deepseek-v3.2: 587 trials to send
+claude-sonnet-5: 588 trials to send
+gemini-3.5-flash: 586 trials to send
+gemini-3.5-flash: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:41:28." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:41:28." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:41:07." }); rerun later to resume
+gpt-4.1: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:41:07." }); rerun later to resume
+10-31 04:19 waiting until 10-31 06:19
+10-31 06:19 2341 trials left, sending up to 581 today
+1120 trials x 4 models, call budget 581
+deepseek-v3.2: 585 trials to send
+gpt-4.1: 584 trials to send
+claude-sonnet-5: 587 trials to send
+gemini-3.5-flash: 585 trials to send
+deepseek-v3.2: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:40:11." }); rerun later to resume
+gpt-4.1: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:40:11." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:40:11." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:40:11." }); rerun later to resume
+10-31 06:20 waiting until 10-31 08:20
+10-31 08:20 2337 trials left, sending up to 577 today
+1120 trials x 4 models, call budget 577
+gpt-4.1: 583 trials to send
+deepseek-v3.2: 584 trials to send
+claude-sonnet-5: 586 trials to send
+gemini-3.5-flash: 584 trials to send
+deepseek-v3.2: 12/584
+gpt-4.1: 12/583
+gemini-3.5-flash: 12/584
+claude-sonnet-5: 12/586
+deepseek-v3.2: 24/584
+gpt-4.1: 24/583
+gemini-3.5-flash: 24/584
+claude-sonnet-5: 24/586
+gemini-3.5-flash: 36/584
+gpt-4.1: 36/583
+deepseek-v3.2: 36/584
+claude-sonnet-5: 36/586
+claude-sonnet-5: 48/586
+deepseek-v3.2: 48/584
+gpt-4.1: 48/583
+gemini-3.5-flash: 48/584
+gpt-4.1: 60/583
+deepseek-v3.2: 60/584
+claude-sonnet-5: 60/586
+gemini-3.5-flash: 60/584
+gemini-3.5-flash: 72/584
+gpt-4.1: 72/583
+deepseek-v3.2: 72/584
+claude-sonnet-5: 72/586
+gpt-4.1: 84/583
+gemini-3.5-flash: 84/584
+deepseek-v3.2: 84/584
+claude-sonnet-5: 84/586
+gemini-3.5-flash: 96/584
+deepseek-v3.2: 96/584
+gpt-4.1: 96/583
+claude-sonnet-5: 96/586
+gemini-3.5-flash: 108/584
+deepseek-v3.2: 108/584
+gpt-4.1: 108/583
+claude-sonnet-5: 108/586
+deepseek-v3.2: 120/584
+gpt-4.1: 120/583
+gemini-3.5-flash: 120/584
+claude-sonnet-5: 120/586
+gpt-4.1: 132/583
+deepseek-v3.2: 132/584
+gemini-3.5-flash: 132/584
+claude-sonnet-5: 132/586
+deepseek-v3.2: 144/584
+gemini-3.5-flash: 144/584
+gemini-3.5-flash: call budget reached, stopping
+gpt-4.1: 144/583
+gpt-4.1: call budget reached, stopping
+claude-sonnet-5: 144/586
+claude-sonnet-5: call budget reached, stopping
+deepseek-v3.2: call budget reached, stopping
+10-31 09:11 waiting until 11-01 00:05
+11-02 12:19 1760 trials left, sending up to 680 today
+11-02 23:14 1480 trials left, sending up to 400 today
+1120 trials x 4 models, call budget 400
+claude-sonnet-5: 372 trials to send
+gpt-4.1: 369 trials to send
+deepseek-v3.2: 369 trials to send
+gemini-3.5-flash: 370 trials to send
+gpt-4.1: 12/369
+gemini-3.5-flash: 12/370
+claude-sonnet-5: 12/372
+deepseek-v3.2: 12/369
+claude-sonnet-5: 24/372
+gpt-4.1: 24/369
+gemini-3.5-flash: 24/370
+deepseek-v3.2: 24/369
+gpt-4.1: 36/369
+gemini-3.5-flash: 36/370
+deepseek-v3.2: 36/369
+claude-sonnet-5: 36/372
+gemini-3.5-flash: 48/370
+gpt-4.1: 48/369
+deepseek-v3.2: 48/369
+claude-sonnet-5: 48/372
+deepseek-v3.2: 60/369
+gpt-4.1: 60/369
+gemini-3.5-flash: 60/370
+claude-sonnet-5: 60/372
+gemini-3.5-flash: 72/370
+gpt-4.1: 72/369
+claude-sonnet-5: 72/372
+deepseek-v3.2: 72/369
+gemini-3.5-flash: 84/370
+gpt-4.1: 84/369
+deepseek-v3.2: 84/369
+claude-sonnet-5: 84/372
+gpt-4.1: 96/369
+deepseek-v3.2: 96/369
+gemini-3.5-flash: 96/370
+claude-sonnet-5: 96/372
+deepseek-v3.2: call budget reached, stopping
+gpt-4.1: call budget reached, stopping
+gemini-3.5-flash: call budget reached, stopping
+claude-sonnet-5: call budget reached, stopping
+11-02 23:49 waiting until 11-03 00:05
+11-03 00:09 1080 trials left, sending up to 680 today
+1120 trials x 4 models, call budget 680
+gpt-4.1: 269 trials to send
+deepseek-v3.2: 269 trials to send
+claude-sonnet-5: 272 trials to send
+gemini-3.5-flash: 270 trials to send
+deepseek-v3.2: quota exhausted after 7 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:47:22." }); rerun later to resume
+claude-sonnet-5: quota exhausted after 7 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:47:22." }); rerun later to resumegpt-4.1: quota exhausted after 7 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:47:22." }); rerun later to resume
+
+gemini-3.5-flash: quota exhausted after 7 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:47:22." }); rerun later to resume
+11-03 00:12 waiting until 11-03 02:12
+11-03 02:13 1052 trials left, sending up to 652 today
+1120 trials x 4 models, call budget 652
+gpt-4.1: 262 trials to send
+claude-sonnet-5: 265 trials to senddeepseek-v3.2: 262 trials to send
+
+gemini-3.5-flash: 263 trials to send
+claude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:46:07." }); rerun later to resume
+gpt-4.1: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:46:07." }); rerun later to resumedeepseek-v3.2: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:46:07." }); rerun later to resume
+
+gemini-3.5-flash: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:46:07." }); rerun later to resume
+11-03 02:14 waiting until 11-03 04:14
+11-03 04:14 1048 trials left, sending up to 648 today
+1120 trials x 4 models, call budget 648
+deepseek-v3.2: 261 trials to send
+claude-sonnet-5: 264 trials to sendgpt-4.1: 261 trials to send
+
+gemini-3.5-flash: 262 trials to send
+claude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:44:52." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:44:31." }); rerun later to resumegemini-3.5-flash: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:44:31." }); rerun later to resume
+
+gpt-4.1: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:44:30." }); rerun later to resume
+11-03 04:15 waiting until 11-03 06:15
+11-03 06:16 1041 trials left, sending up to 641 today
+1120 trials x 4 models, call budget 641
+gpt-4.1: 259 trials to send
+claude-sonnet-5: 263 trials to send
+gemini-3.5-flash: 260 trials to send
+deepseek-v3.2: 259 trials to send
+claude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:43:15." }); rerun later to resumegpt-4.1: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:43:15." }); rerun later to resumedeepseek-v3.2: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:43:15." }); rerun later to resume
+gemini-3.5-flash: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:43:15." }); rerun later to resume
+
+
+11-03 06:17 waiting until 11-03 08:17
+11-03 08:17 1037 trials left, sending up to 637 today
+1120 trials x 4 models, call budget 637
+deepseek-v3.2: 258 trials to send
+claude-sonnet-5: 262 trials to send
+gemini-3.5-flash: 259 trials to send
+gpt-4.1: 258 trials to send
+gpt-4.1: 12/258
+claude-sonnet-5: 12/262
+gemini-3.5-flash: 12/259
+deepseek-v3.2: 12/258
+gpt-4.1: 24/258
+gemini-3.5-flash: 24/259
+deepseek-v3.2: 24/258
+claude-sonnet-5: 24/262
+gemini-3.5-flash: 36/259
+deepseek-v3.2: 36/258
+claude-sonnet-5: 36/262
+gpt-4.1: 36/258
+gemini-3.5-flash: 48/259
+gpt-4.1: 48/258
+claude-sonnet-5: 48/262
+deepseek-v3.2: 48/258
+deepseek-v3.2: 60/258
+gemini-3.5-flash: 60/259
+gpt-4.1: 60/258
+claude-sonnet-5: 60/262
+claude-sonnet-5: 72/262
+deepseek-v3.2: 72/258
+gemini-3.5-flash: 72/259
+gpt-4.1: 72/258
+gemini-3.5-flash: 84/259
+deepseek-v3.2: 84/258
+claude-sonnet-5: 84/262
+gpt-4.1: 84/258
+gemini-3.5-flash: 96/259
+gpt-4.1: 96/258
+deepseek-v3.2: 96/258
+claude-sonnet-5: 96/262
+gpt-4.1: 108/258
+deepseek-v3.2: 108/258
+claude-sonnet-5: 108/262
+gemini-3.5-flash: 108/259
+gpt-4.1: 120/258
+gemini-3.5-flash: 120/259
+deepseek-v3.2: 120/258
+claude-sonnet-5: 120/262
+deepseek-v3.2: 132/258
+claude-sonnet-5: 132/262
+gemini-3.5-flash: 132/259
+gpt-4.1: 132/258
+gemini-3.5-flash: 144/259
+gpt-4.1: 144/258
+deepseek-v3.2: 144/258
+claude-sonnet-5: 144/262
+   network error ConnectionError, retrying
+   network error ConnectionError, retrying
+   network error ConnectionError, retrying
+   network error ConnectionError, retrying
+   network error ConnectionError, retrying
+   network error ConnectionError, retrying
+   network error ConnectionError, retrying
+   network error ConnectionError, retrying
+deepseek-v3.2: 156/258
+gpt-4.1: 156/258
+gemini-3.5-flash: 156/259
+claude-sonnet-5: 156/262
+gemini-3.5-flash: call budget reached, stopping
+deepseek-v3.2: call budget reached, stopping
+claude-sonnet-5: call budget reached, stopping
+gpt-4.1: call budget reached, stopping
+11-03 09:59 waiting until 11-04 00:05
+11-03 10:07 waiting until 11-04 00:05
+11-03 22:42 waiting until 11-04 00:05
+11-04 00:08 400 trials left, sending up to 680 today
+1120 trials x 4 models, call budget 680
+deepseek-v3.2: 99 trials to send
+gpt-4.1: 98 trials to send
+claude-sonnet-5: 103 trials to send
+gemini-3.5-flash: 100 trials to send
+gpt-4.1: 12/98
+deepseek-v3.2: 12/99
+claude-sonnet-5: 12/103
+gemini-3.5-flash: 12/100
+claude-sonnet-5: quota exhausted after 18 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:45:19." }); rerun later to resumegemini-3.5-flash: quota exhausted after 18 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:45:19." }); rerun later to resumedeepseek-v3.2: quota exhausted after 18 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:45:19." }); rerun later to resume
+gpt-4.1: quota exhausted after 18 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 07:45:19." }); rerun later to resume
+
+
+11-04 00:15 waiting until 11-04 02:15
+11-04 02:15 328 trials left, sending up to 608 today
+1120 trials x 4 models, call budget 608
+deepseek-v3.2: 81 trials to send
+gemini-3.5-flash: 82 trials to send
+gpt-4.1: 80 trials to send
+claude-sonnet-5: 85 trials to send
+deepseek-v3.2: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:43:53." }); rerun later to resumeclaude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:43:53." }); rerun later to resume
+
+gpt-4.1: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:43:32." }); rerun later to resumegemini-3.5-flash: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 05:43:32." }); rerun later to resume
+
+11-04 02:16 waiting until 11-04 04:16
+11-04 04:17 322 trials left, sending up to 602 today
+1120 trials x 4 models, call budget 602
+gemini-3.5-flash: 80 trials to send
+deepseek-v3.2: 80 trials to send
+gpt-4.1: 78 trials to send
+claude-sonnet-5: 84 trials to send
+gemini-3.5-flash: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:42:06." }); rerun later to resumegpt-4.1: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:42:06." }); rerun later to resume
+
+deepseek-v3.2: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:41:45." }); rerun later to resumeclaude-sonnet-5: quota exhausted after 2 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 03:41:45." }); rerun later to resume
+
+11-04 04:18 waiting until 11-04 06:18
+11-04 06:18 316 trials left, sending up to 596 today
+1120 trials x 4 models, call budget 596
+claude-sonnet-5: 82 trials to send
+deepseek-v3.2: 78 trials to send
+gpt-4.1: 77 trials to send
+gemini-3.5-flash: 79 trials to send
+gpt-4.1: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:40:19." }); rerun later to resumeclaude-sonnet-5: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:40:19." }); rerun later to resume
+
+gemini-3.5-flash: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:40:19." }); rerun later to resume
+deepseek-v3.2: quota exhausted after 1 trials ({ "statusCode": 403, "message": "Out of call volume quota. Quota will be replenished in 01:40:19." }); rerun later to resume
+11-04 06:20 waiting until 11-04 08:20
+11-04 08:20 312 trials left, sending up to 592 today
+1120 trials x 4 models, call budget 592
+gpt-4.1: 76 trials to send
+claude-sonnet-5: 81 trials to send
+deepseek-v3.2: 77 trials to send
+gemini-3.5-flash: 78 trials to send
+gpt-4.1: 12/76
+gemini-3.5-flash: 12/78
+deepseek-v3.2: 12/77
+claude-sonnet-5: 12/81
+gemini-3.5-flash: 24/78
+deepseek-v3.2: 24/77
+gpt-4.1: 24/76
+claude-sonnet-5: 24/81
+gpt-4.1: 36/76
+deepseek-v3.2: 36/77
+gemini-3.5-flash: 36/78
+claude-sonnet-5: 36/81
+gemini-3.5-flash: 48/78
+deepseek-v3.2: 48/77
+gpt-4.1: 48/76
+claude-sonnet-5: 48/81
+gemini-3.5-flash: 60/78
+gpt-4.1: 60/76
+claude-sonnet-5: 60/81
+deepseek-v3.2: 60/77
+deepseek-v3.2: 72/77
+gemini-3.5-flash: 72/78
+claude-sonnet-5: 72/81
+gpt-4.1: 72/76
+gpt-4.1: 76/76
+deepseek-v3.2: 77/77
+gemini-3.5-flash: 78/78
+claude-sonnet-5: 81/81
+11-04 08:49 run 'main' complete
