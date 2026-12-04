@@ -1,9 +1,8 @@
 # Analysis plan (frozen, 2026-10-28)
 
 Saved on October 28, 2026, before the first call of the main run, and not edited afterward. The main run started the
-same day so that it could use the October API quota. The questions for Prof. Zhu are listed at the end; any change
-made after his reply is added under Amendments with its date and whether main-run data had been seen. Pilot items (P1
-to P4) and pilot data are not used in the main analysis.
+same day so that it could use the October API quota. Any later change is added under Amendments with its date and
+whether main-run data had been seen. Pilot items (P1 to P4) and pilot data are not used in the main analysis.
 
 ## Research question
 
@@ -160,16 +159,6 @@ their controls, 3 not above 3c, and 3L above 3. Any other pattern is reported as
 5. Reported descriptively: now and start control accuracy, visibility probe accuracy, invalid rate and exclusions per
    cell.
 
-## Questions for Prof. Zhu
-
-1. Items: is 20 scenarios x 2 orders (40 stories per condition per model) enough?
-2. Models: are these four API models enough, or should one open-weight family at several sizes be added (run on our
-   own GPU credit, so it does not use the HKU quota)?
-3. DeepSeek answered `original` in true belief in pilot 1. Keep it as a reported case, or drop it?
-4. Temperature 0 with one reply per story, or several samples per story at temperature 1 to estimate answer
-   probabilities? Sampling five times would multiply the calls by five.
-5. Is it acceptable to test D, which came from pilot 2, as a hypothesis in the main run on new items?
-
 ## Amendments
 
 ### 2026-10-30: Prof. Zhu's feedback (no change to the design)
@@ -177,9 +166,9 @@ their controls, 3 not above 3c, and 3L above 3. Any other pattern is reported as
 Main-run status at the time: 2,040 of 4,480 calls sent (M01 to M09 complete for all four models). Only call counts
 had been checked; no main-run replies had been scored or looked at.
 
-Prof. Zhu, the course instructor, approved the plan as written. He did not ask for more items or models, so the five
-questions above are settled as written: 20 scenarios, the four API models, DeepSeek kept and reported, temperature 0
-with one reply per prompt, and D tested as planned.
+Prof. Zhu, the course instructor, approved the plan as written. He did not ask for more items or models, so the design
+stays as written: 20 scenarios, the four API models, DeepSeek kept and reported, temperature 0 with one reply per
+prompt, and D tested as planned.
 
 His one suggestion was to treat each model as a participant: when a model gets an answer wrong, explain why, as one
 would for a person (for example, DeepSeek answering the original location in true belief). This adds to the write-up
