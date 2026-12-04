@@ -1,7 +1,7 @@
 # Analysis plan (frozen, 2026-10-28)
 
 Saved on October 28, 2026, before the first call of the main run, and not edited afterward. The main run started the
-same day so that it could use the October API quota. The questions sent to Prof. Zhu are listed at the end; any change
+same day so that it could use the October API quota. The questions for Prof. Zhu are listed at the end; any change
 made after his reply is added under Amendments with its date and whether main-run data had been seen. Pilot items (P1
 to P4) and pilot data are not used in the main analysis.
 
@@ -160,7 +160,7 @@ their controls, 3 not above 3c, and 3L above 3. Any other pattern is reported as
 5. Reported descriptively: now and start control accuracy, visibility probe accuracy, invalid rate and exclusions per
    cell.
 
-## Questions sent to Prof. Zhu
+## Questions for Prof. Zhu
 
 1. Items: is 20 scenarios x 2 orders (40 stories per condition per model) enough?
 2. Models: are these four API models enough, or should one open-weight family at several sizes be added (run on our

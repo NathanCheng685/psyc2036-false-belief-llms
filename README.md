@@ -14,7 +14,8 @@ question, two fact questions (Now and Start) and, in four conditions, a visibili
 | --- | --- |
 | `data/materials/` | Scenario slots: `scenarios_main.json` (M01 to M20) and `scenarios_pilot.json` (P1 to P4) |
 | `data/raw/main/` | Every API call of the main run, one JSON line per call, and the run log (`drive.log`) |
-| `data/raw/pilot1/`, `data/raw/pilot2/` | The pilot (scenarios P1 to P4), not used in the main analysis |
+| `data/raw/pilot1/` | First pilot (October 26; scenarios P1 and P2): six conditions, before the look conditions and the visibility probe were added |
+| `data/raw/pilot2/` | Second pilot (October 27; scenarios P3 and P4): the four glass and wood conditions, with the visibility probe. Neither pilot is used in the main analysis |
 | `data/raw/followup_first/` | Exploratory check on DeepSeek V3.2, added after the main results were seen |
 | `utils/stimuli.py` | Sentence templates, the eight conditions and the exact question wording |
 | `utils/parse.py` | Scoring rule, fixed before the pilot |
