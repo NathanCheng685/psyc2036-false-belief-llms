@@ -23,6 +23,7 @@ NAMES = {"1_false_belief": "False belief", "2_true_belief": "True belief", "3_tr
          "3c_opaque": "Wood", "3L_transparent_look": "Glass + look", "3Lc_opaque_look": "Wood + look",
          "4_message": "Message", "4c_message_other": "Message to other"}
 BLUE, ORANGE, GRAY, INK = "#2a78d6", "#eb6834", "#c9c8c2", "#0b0b0b"
+ZERO = {"#c9c8c2": "#a8a7a0"}   # zero markers for the light gray bars are drawn a little darker
 plt.rcParams.update({"font.family": "Arial", "font.size": 7.5, "axes.linewidth": 0.6, "xtick.major.width": 0.6,
                      "ytick.major.width": 0.6, "axes.edgecolor": "#52514e", "text.color": INK,
                      "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK})
@@ -31,7 +32,7 @@ plt.rcParams.update({"font.family": "Arial", "font.size": 7.5, "axes.linewidth":
 def fig_belief():
     """Share of new-location answers: each access condition next to its no-access control."""
     sh = pd.read_csv(RES / "1_belief_shares.csv").set_index(["model_tag", "condition"])
-    pairs = [("Watched", "2_true_belief", "1_false_belief"), ("Glass", "3_transparent", "3c_opaque"),
+    pairs = [("True belief", "2_true_belief", "1_false_belief"), ("Glass", "3_transparent", "3c_opaque"),
              ("Glass + look", "3L_transparent_look", "3Lc_opaque_look"), ("Message", "4_message", "4c_message_other")]
     fig, axes = plt.subplots(1, 4, figsize=(7.0, 2.3), sharey=True)
     x, w = np.arange(len(pairs)), 0.36
@@ -42,6 +43,9 @@ def fig_belief():
             lo = np.clip(y - [r.ci_lo for r in rows], 0, None)
             hi = np.clip([r.ci_hi for r in rows] - y, 0, None)
             ax.bar(x + offset, y, w, color=color, zorder=2)
+            zero = y == 0    # a bar of height 0 is invisible, so mark it with a short line on the baseline
+            ax.hlines(np.zeros(zero.sum()), (x + offset - w / 2)[zero], (x + offset + w / 2)[zero],
+                      color=ZERO.get(color, color), linewidth=2.2, zorder=4, clip_on=False)
             ax.errorbar(x + offset, y, yerr=[lo, hi], fmt="none", ecolor=INK, elinewidth=0.7, capsize=1.6, zorder=3)
         ax.set_title(name, fontsize=8.5, pad=4)
         ax.set_xticks(x, [p[0] for p in pairs], rotation=28, ha="right", rotation_mode="anchor")
@@ -78,9 +82,8 @@ def fig_probe():
                 n = int(row[belief].sum()) if len(row) else 0
                 if n:
                     ax.barh(y, n, left=left, height=0.62, color=color, hatch=hatch, edgecolor="white", linewidth=0.8)
-                    if n >= 3:
-                        ax.text(left + n / 2, y, str(n), ha="center", va="center", fontsize=7,
-                                color="white" if hatch is None else INK)
+                    ax.text(left + n / 2, y, str(n), ha="center", va="center", fontsize=7 if n >= 3 else 6,
+                            color="white" if hatch is None else INK)
                     left += n
             ys.append(y)
             labels.append(cname)

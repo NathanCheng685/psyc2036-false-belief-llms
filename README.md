@@ -1,7 +1,7 @@
 # Do LLMs track what a character knows? A false-belief experiment with four models
 
 Code, materials and data for the PSYC2036 mini-experimental report "Do LLMs Track What a Character Knows, or Follow a
-Story Script? A False-Belief Experiment With Four Models" (Yi Cheng, The University of Hong Kong, 2026).
+Simple Rule? A False-Belief Experiment with Four Models" (Yi Cheng, The University of Hong Kong, 2026).
 
 Four LLMs (GPT-4.1, Gemini 3.5 Flash, Claude Sonnet 5 and DeepSeek V3.2) read 20 new false-belief scenarios in eight
 conditions. In some conditions the character is away during the move but can still learn about it, through a glass
